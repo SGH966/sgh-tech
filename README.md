@@ -1,11 +1,11 @@
-# SGH TICH
+# SGH TECH
 
-الموقع التعريفي لشركة SGH TICH للبنية التقنية.
+الموقع التعريفي لشركة SGH TECH للبنية التقنية.
 
 ## المحتوى
 
 - `index.html`: الموقع كاملًا في ملف واحد (عربي وإنجليزي)، والشعار مضمّن داخله.
-- `assets/logo/`: الشعار بصيغة SVG (`sgh-tich-logo.svg` مع الاسم، و`sgh-tich-emblem.svg` الرمز وحده).
+- `assets/logo/`: الشعار بصيغة SVG (`sgh-tech-logo.svg` مع الاسم، و`sgh-tech-emblem.svg` الرمز وحده).
 - `assets/images/`: صور الشعار الأصلي السابق، محفوظة للرجوع إليها ولا يستخدمها الموقع.
 
 ## التشغيل
@@ -14,14 +14,14 @@
 
 ---
 
-# SGH TICH (English)
+# SGH TECH (English)
 
-Company website for SGH TICH, an IT infrastructure company.
+Company website for SGH TECH, an IT infrastructure company.
 
 ## Contents
 
 - `index.html`: the whole site in one file (Arabic and English), with the logo inlined.
-- `assets/logo/`: the logo as SVG (`sgh-tich-logo.svg` with wordmark, `sgh-tich-emblem.svg` emblem only).
+- `assets/logo/`: the logo as SVG (`sgh-tech-logo.svg` with wordmark, `sgh-tech-emblem.svg` emblem only).
 - `assets/images/`: the earlier original logo images, kept for reference and not used by the site.
 
 ## Running
